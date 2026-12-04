@@ -180,3 +180,29 @@ Interview Scheduled Status: Pending
 Interview Status: Pending
 Result:- Pending
 -----------------------------------------------------
+Date:- 02/12/2026
+Contact No :- 8585916473
+Contact Name:- Naukari 02-12-26
+Company: Inn-think Technologies Private Limited
+Budget- 8 LPA (Negotiable)
+Name:- Swati Kaushal
+Source:- Naukakari.com
+Que Ask:- Experience, Location (Delhi), Tech Stck, (agree to relocate Noida?), 
+Response:- Scheduled for Monday (07 December)
+Interview Scheduled Status: Pending
+Interview Status: Pending
+Result:- Pending
+-----------------------------------------------------
+Date:- 03/12/2026
+Contact No :- 8409032207
+Contact Name:- Naukari 03-12-26
+Company: Motherson Technology Services Limited.
+Budget- 8 LPA (Negotiable)
+Name:- Sakshee Swapnil
+Source:- Naukakari.com
+Que Ask:- Experience, Location (Delhi), Tech Stck, (agree to relocate Noida?), 
+Response:- Scheduled for Monday (08 December)
+Interview Scheduled Status: Done
+Interview Status: Pending
+Result:- Pending
+-----------------------------------------------------
