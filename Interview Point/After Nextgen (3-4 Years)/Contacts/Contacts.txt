@@ -187,10 +187,10 @@ Company: Inn-think Technologies Private Limited
 Budget- 8 LPA (Negotiable)
 Name:- Swati Kaushal
 Source:- Naukakari.com
-Que Ask:- Experience, Location (Delhi), Tech Stck, (agree to relocate Noida?), 
-Response:- Scheduled for Monday (07 December)
-Interview Scheduled Status: Pending
-Interview Status: Pending
+Que Ask:- Inn-think Technologies.md 
+Response:- will be informed.
+Interview Scheduled Status: Done
+Interview Status: Done
 Result:- Pending
 -----------------------------------------------------
 Date:- 03/12/2026
@@ -202,6 +202,19 @@ Name:- Sakshee Swapnil
 Source:- Naukakari.com
 Que Ask:- Experience, Location (Delhi), Tech Stck, (agree to relocate Noida?), 
 Response:- Scheduled for Monday (08 December)
+Interview Scheduled Status: Done
+Interview Status: Pending
+Result:- Pending
+-----------------------------------------------------
+Date:- 07/12/2026
+Contact No :- jyoti@mastermindnetwork.co.in
+Contact Name:- mail on umeshkes91@gmail.com
+Company: Niva Bupa Health Insurance, Noida.
+Budget- 
+Name:- Jyoti Saraswat
+Source:- Naukakari.com
+Que Ask:-  
+Response:- Mailed for Interview (15th December 26)
 Interview Scheduled Status: Done
 Interview Status: Pending
 Result:- Pending
