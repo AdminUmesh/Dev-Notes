@@ -200,11 +200,11 @@ Company: Motherson Technology Services Limited.
 Budget- 8 LPA (Negotiable)
 Name:- Sakshee Swapnil
 Source:- Naukakari.com
-Que Ask:- Experience, Location (Delhi), Tech Stck, (agree to relocate Noida?), 
-Response:- Scheduled for Monday (08 December)
+Que Ask:- Motherson Technology.md
+Response:- We discuse the things when hr available.
 Interview Scheduled Status: Done
-Interview Status: Pending
-Result:- Pending
+Interview Status: Done
+Result:- Done
 -----------------------------------------------------
 Date:- 07/12/2026
 Contact No :- jyoti@mastermindnetwork.co.in
