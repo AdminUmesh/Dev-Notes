@@ -36,6 +36,8 @@
 12. What is CURSOR in SQL Server
 13. What is the size of `Max` in dataType
 14. What is Trigger and When I can use this
+15. What is Join. Types of join and their use
+16. What is Cluster
 
 ## C#/.Net
 
@@ -60,6 +62,8 @@
 19. Async Vs Await
 20. Session Vs Cookies (When choose which)? and their uses.
 21. Types of cookies and their use
+22. Authentication vs Authorization
+23. When Postback is work. On refresh or on click on a button
 
 # Round-3 (Managerial)- `14-12-2026`
 
