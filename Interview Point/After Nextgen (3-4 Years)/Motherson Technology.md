@@ -1,22 +1,42 @@
-# Angular
+# Round-1 (AI)- `04-12-2026`
+1. How you check the API Performance. How you Improve this
+2. How you mannage the deadline 
+3. How you mannage if today is deadLine and your work is not done till now.
+4. How you insure the api result it is correct and How to maintain the correctness and queality of api result.
+5. What challanges you face during your working and how to resolve this.
+6. Tell me about your current Project
+7. What is the way to debug the response and sql
+
+# Round-2 (Technical)- `08-12-2026`
+
+## General
+1. Introduce YourSelf
+2. Explain your Current and Working Project.
+3. In your QR Order Project How you show the item if they out of stocks.
+
+## Angular
 
 1. How to create .env file so that i can't comment/uncomment API url while build or work locally (in which file we configure this).
 2. How you configure HTTP in your Project.
 
-# SQL
+## SQL
 
 1. Delete dublicate data from table.
 2. Explain CTE and Rank, DenseRank
 3. What is StoreProcedure and function and What is defference in this.
 4. can i call stored procedure in function and a function in stored procedure.
-5. diffrence between transaction and rollback
+5. Difference between transaction and rollback
 6. What is Index and type of index. Why we use Index
 7. Cluster vs Non-Cluster Index (When we use which)
 8. On how many column i can apply culester and non cluster index.
 9. Primary key vs unique key. Can i use many null in unique key
 10. Can i apply unique key and Primary key on multiple column
+11. Group by vs Distinct
+12. What is CURSOR in SQL Server
+13. What is the size of `Max` in dataType
+14. What is Trigger and When I can use this
 
-# C#/.Net
+## C#/.Net
 
 1. What is the use of PostBack KeyWord.
 2. Page rendering lifecycle in .net
@@ -33,11 +53,9 @@
 13. What if we close the login tab and again open the same url in anoher tab? (is tocken expire?). what if i closed all tab or browser (then the tocken expire)
 14. What happens if someone stole the tocken from browser.
 15. Explain Ref, Out and In Keyword and what its works.
+16. String vs StringBuilder
 
-# ABC
-1. Introduce YourSelf
-2. Explain your Current and Working Project.
-3. In QR Order How you show the item if they out of stocks.
+# Round-3 (Managerial)- `14-12-2026`
 
 ## Practice YourSelf
 1. Notice Period
@@ -67,3 +85,6 @@
 | ₹7.5 LPA | 66.7% | 38.9% | **₹56,500** | Good opportunity |
 | ₹8 LPA | 77.8% | 48.1% | **₹60,667** | Very attractive |
 | ₹8.5 LPA | 88.9% | 57.4% | **₹64,833** | Excellent financially |
+
+
+

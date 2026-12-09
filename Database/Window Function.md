@@ -1,5 +1,5 @@
 # Window Function
-A **Window Function** performs a calculation across a set of table rows related to the current row.
+**Window Function** performs a calculation on multiple rows related to the current row.
 
 `Unlike GROUP BY, it **does not collapse rows**.`
 
@@ -158,3 +158,75 @@ FROM Employees;
 Here, ranking **starts again from 1 for each department**.
 
 ---
+
+# GROUP BY Vs Window Function
+
+Unlike GROUP BY, Window function **does not collapse rows**.
+
+## 1. Employee Table
+
+Suppose we have this `Employees` table:
+
+| Employee | Department | Salary |
+|---|---|---:|
+| Rahul | IT | 30000 |
+| Amit | IT | 40000 |
+| Priya | HR | 25000 |
+| Neha | HR | 35000 |
+
+## 2. Using `GROUP BY`
+
+**Requirement:** Find the total salary of each department.
+
+```sql
+SELECT
+    Department,
+    SUM(Salary) AS TotalSalary
+FROM Employees
+GROUP BY Department;
+```
+
+**Output:**
+
+| Department | TotalSalary |
+|---|---:|
+| IT | 70000 |
+| HR | 60000 |
+
+**What happens?**
+- The result contains one row per department.
+- Individual employee rows are not shown in this result.
+
+## 3. Using a Window Function
+
+**Requirement:** Show each employee's salary along with their department's total salary.
+
+```sql
+SELECT
+    Employee,
+    Department,
+    Salary,
+    SUM(Salary) OVER (PARTITION BY Department) AS TotalSalary
+FROM Employees;
+```
+
+**Output:**
+
+| Employee | Department | Salary | TotalSalary |
+|---|---|---:|---:|
+| Rahul | IT | 30000 | 70000 |
+| Amit | IT | 40000 | 70000 |
+| Priya | HR | 25000 | 60000 |
+| Neha | HR | 35000 | 60000 |
+
+**What happens?**
+
+- The IT department total is calculated as 70000.
+- The HR department total is calculated as 60000.
+- Each employee's individual row remains in the result.
+- The department total is repeated for each employee in that department.
+
+## 4. Easy Way to Remember
+
+- **GROUP BY = Combine rows into groups and return a summary.**
+- **Window Function = Calculate across rows but keep individual rows.**
