@@ -5,7 +5,8 @@
 4. How you insure the api result it is correct and How to maintain the correctness and queality of api result.
 5. What challanges you face during your working and how to resolve this.
 6. Tell me about your current Project
-7. What is the way to debug the response and sql
+7. How you debug you sql errors.
+8. Are you worked on loggs. Which logs method you used in your Project.
 
 # Round-2 (Technical)- `08-12-2026`
 
@@ -54,6 +55,11 @@
 14. What happens if someone stole the tocken from browser.
 15. Explain Ref, Out and In Keyword and what its works.
 16. String vs StringBuilder
+17. What is Garbage Collection
+18. What is threads and Multiple Threads
+19. Async Vs Await
+20. Session Vs Cookies (When choose which)? and their uses.
+21. Types of cookies and their use
 
 # Round-3 (Managerial)- `14-12-2026`
 
