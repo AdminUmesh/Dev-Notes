@@ -19,6 +19,112 @@ Process
        └── Executes code
 ```
 
+### Threading
+Threading is the process of creating, managing, and executing threads within a program to perform tasks.
+
+**In simple words:** Threading allows a program to execute its work using one or more threads.
+
+**Example:**
+- One thread handles printing numbers.
+- Another thread handles printing names.
+
+### Multithreading
+
+Multithreading means using multiple threads within the same process to execute different tasks concurrently.
+
+Imagine two workers in an e-commerce application:
+
+- Thread 1 processes a customer order.
+- Thread 2 generates the order invoice.
+
+Both can make progress independently.
+
+### Example: Creating two threads
+
+```csharp
+using System;
+using System.Threading;
+
+class Program
+{
+    static void Main()
+    {
+        Thread t1 = new Thread(ProcessOrder);
+        Thread t2 = new Thread(GenerateInvoice);
+
+        t1.Start();
+        t2.Start();
+
+        t1.Join();
+        t2.Join();
+
+        Console.WriteLine("Order workflow completed");
+    }
+
+    static void ProcessOrder()
+    {
+        Console.WriteLine("Processing customer order...");
+        // Add order-processing logic here.
+    }
+
+    static void GenerateInvoice()
+    {
+        Console.WriteLine("Generating order invoice...");
+        // Add invoice-generation logic here.
+    }
+}
+```
+
+**What happens?**
+
+- `new Thread()` creates a new thread.
+- `Start()` starts executing that thread's method.
+- Both threads can make progress concurrently.
+- `Join()` makes the main thread wait until that thread finishes.
+
+The output order may change because the operating system schedules the threads.
+
+## 3. Single-threading vs Multithreading
+
+### Single-threading
+
+**Thread 1**
+
+Process customer order → Generate invoice
+
+One thread executes both tasks sequentially.
+
+### Multithreading
+
+**Thread 1**
+
+Process customer order
+
+**Thread 2**
+
+Generate invoice
+
+Multiple threads can execute different tasks concurrently.
+
+## 4. Why do we need multithreading?
+
+Suppose your e-commerce application has two independent, CPU-intensive tasks:
+
+- Task A: Calculate discounts and taxes for a large batch of orders.
+- Task B: Generate sales reports for the same period.
+
+Instead of executing them one after another, multiple threads can work on them concurrently.
+
+**Benefits:**
+
+- Better CPU utilization.
+- Multiple tasks can make progress at the same time.
+- Can improve performance for suitable workloads.
+
+**Note:** Concurrent execution doesn't always mean simultaneous execution. Actual parallel execution depends on available CPU cores and scheduling.
+
+**In your ASP.NET Core API:** You normally don't need to create threads manually for every API request. ASP.NET Core manages request execution, and asynchronous database/API calls help free threads while waiting for I/O.
+
 ------------------------------------------------------------------------
 
 ## 2. Thread in C# / .NET

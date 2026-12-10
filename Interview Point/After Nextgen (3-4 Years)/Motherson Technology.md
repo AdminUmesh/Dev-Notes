@@ -19,6 +19,8 @@
 
 1. How to create .env file so that i can't comment/uncomment API url while build or work locally (in which file we configure this).
 2. How you configure HTTP in your Project.
+3. Diffeence between Observable and Signal
+4. How can we achieve asynchronous programing in angular     
 
 ## SQL
 
@@ -44,7 +46,7 @@
 1. What is the use of PostBack KeyWord.
 2. Page rendering lifecycle in .net
 3. in which .net framework you worked on
-4. Write the code to print dublicate data from a array/
+4. Write the code to print dublicate data from a array
 5. What is oops and types of OOPS and use of oops.
 6. diffrent bettween Interface and obstract class.
 7. What is DI, Use of DI and how can achieved this
@@ -64,6 +66,7 @@
 21. Types of cookies and their use
 22. Authentication vs Authorization
 23. When Postback is work. On refresh or on click on a button
+24. Boxing vs UnBoxing
 
 # Round-3 (Managerial)- `14-12-2026`
 
@@ -95,6 +98,3 @@
 | ₹7.5 LPA | 66.7% | 38.9% | **₹56,500** | Good opportunity |
 | ₹8 LPA | 77.8% | 48.1% | **₹60,667** | Very attractive |
 | ₹8.5 LPA | 88.9% | 57.4% | **₹64,833** | Excellent financially |
-
-
-
