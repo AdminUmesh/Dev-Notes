@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HttpOnly Cookie Practice</title>
+</head>
+<body>
+
+    <h2>HttpOnly Cookie Practice</h2>
+
+    <button onclick="setCookie()">
+        1. Set HttpOnly Cookie
+    </button>
+
+    <button onclick="sendRequest()">
+        2. Send API Request
+    </button>
+
+    <button onclick="deleteCookie()">
+        3. Delete Cookie
+    </button>
+
+    <h3>Output</h3>
+    <pre id="output"></pre>
+
+    <script>
+
+        // 1. Ask API to create HttpOnly cookie
+       async function setCookie() {
+
+    const response = await fetch("/api/cookie/set");
+
+    const text = await response.text();
+
+    console.log("Status:", response.status);
+    console.log("Content-Type:", response.headers.get("content-type"));
+    console.log("Response:", text);
+
+    if (!response.ok) {
+        showOutput("API Error: " + text);
+        return;
+    }
+
+    try {
+        showOutput(JSON.parse(text));
+    }
+    catch {
+        showOutput("Expected JSON but received: " + text);
+    }
+}
+
+        // 2. Send request - browser automatically sends cookie
+        async function sendRequest() {
+
+            const response = await fetch("/api/cookie/check", {
+                method: "GET",
+                credentials: "include"
+            });
+
+            const result = await response.json();
+
+            showOutput(result);
+        }
+
+        // 3. Delete cookie
+        async function deleteCookie() {
+
+            const response = await fetch("/api/cookie/delete");
+
+            const result = await response.json();
+
+            showOutput(result);
+        }
+
+        function showOutput(data) {
+
+            document.getElementById("output").textContent =
+                JSON.stringify(data, null, 2);
+        }
+
+    </script>
+
+</body>
+</html>

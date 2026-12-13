@@ -19,7 +19,7 @@
 
 1. How to create .env file so that i can't comment/uncomment API url while build or work locally (in which file we configure this).
 2. How you configure HTTP in your Project.
-3. Diffeence between Observable and Signal
+3. Diffeence between Observable and Promise
 4. How can we achieve asynchronous programing in angular     
 
 ## SQL
