@@ -70,31 +70,13 @@
 
 # Round-3 (Managerial)- `14-12-2026`
 
-## Practice YourSelf
-1. Notice Period
-2. Working Days
-3. confirtation
-4. increament
-5. Leave & Sandwich & Policy
-6. Job and Responciblity
-7. What you say in Nextgen. Why you leave there
-
-### Why you Leave the current Company (role and responciblity)
-### How can i trust you. You can stay here
-### I Can't be provide almost double
-### Family Background
-### Reason for leave all previous company
-### Notice Period
-
-
-## Salary Comparison table
-
-| Motherson CTC | Hike on current ₹4.5 LPA | Hike after Increment expected ₹5.4 LPA | Approx. amount after PF* | My opinion |
-|---:|---:|---:|---:|---|
-| ₹5.5 LPA | 22.2% | 1.9% | **₹39,833** | Too low |
-| ₹6 LPA | 33.3% | 11.1% | **₹44,000** | Not worth it |
-| ₹6.5 LPA | 44.4% | 20.4% | **₹48,167** | Consider carefully |
-| ₹7 LPA | 55.6% | 29.6% | **₹52,333** | Minimum consideration |
-| ₹7.5 LPA | 66.7% | 38.9% | **₹56,500** | Good opportunity |
-| ₹8 LPA | 77.8% | 48.1% | **₹60,667** | Very attractive |
-| ₹8.5 LPA | 88.9% | 57.4% | **₹64,833** | Excellent financially |
+1. Tell me about Yourself.
+2. What is the role and responsiblity in nextgen.
+3. What is the formate of web.config file and what we write in this
+4. what is StringBuilder. Tell me the namespace of stringBuilder
+5. Write the angular code for form registration with validation
+6. Delete Dublicate Data form table 
+7. When we use const and Readonly in real life
+8. What is Authentication. Which authentication you use in your project.
+9. What is JWT
+10. What is the nameSpace use for upload/access a file.
