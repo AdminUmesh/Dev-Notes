@@ -135,11 +135,11 @@ Company: Niva Bupa Health Insurance, Noida.
 Budget- 
 Name:- Jyoti Saraswat
 Source:- Naukari.com
-Que Ask:- Experience, Location to Delhi
+Que Ask:- Niva Bupa Health Insurance.md
 Response:- Inform if Shortlisted
 Interview Scheduled Status: Done
-Interview Status: Pending
-Result:- Pending
+Interview Status: Done
+Result:- Rejected
 -----------------------------------------------------
 Date:- 09/11/2026
 Contact No :- 8056279449
