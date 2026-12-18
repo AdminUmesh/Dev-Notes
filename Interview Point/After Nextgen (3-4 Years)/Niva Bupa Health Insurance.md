@@ -30,3 +30,9 @@
 29. Select 10.0/3 or Select 10/3 (What is the output in sql)
 30. How you can fix production error
 31. How you check (What is the reason of slow response) on production
+32. How to Protect from SQL Injection
+33. HTTP vs HTTPS
+34. SSL vs TSL
+35. Public Key Vs Private Key
+36. Encryption vs Decryption
+37. What is Default HTTP port and Default HTTPS port
