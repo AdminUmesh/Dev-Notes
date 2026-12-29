@@ -1,7 +1,6 @@
 ## 1. What is Qdrant?
 - Qdrant is a **vector database** used for similarity search, semantic search, and RAG applications.
 - It stores vectors (numerical embeddings) together with payload data (text and metadata).
-- Qdrant does **not** generate embeddings. An embedding model such as Ollama's `nomic-embed-text` does that.
 
 ## 2. How Qdrant fits into RAG
 1. Split documents into smaller chunks.
